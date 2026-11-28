@@ -1,0 +1,8 @@
+version: "1"
+ignore:
+  - paths: ["app/server.py"]
+    rules: ["rules.rafter.generic.api-security.rafter.api-security.cors-wildcard-origin-WRONG"]
+    reason: "probe: wrong id must not suppress (sb-x4ti)"
+  - paths: ["app/crypto_cfg.py"]
+    rules: ["rules.rafter.generic.crypto.rafter.crypto.hardcoded-encryption-key-WRONG"]
+    reason: "probe: wrong id must not suppress (sb-x4ti)"
